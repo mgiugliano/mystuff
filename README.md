@@ -4,6 +4,21 @@
 
 ---
 
+## Screenshots
+
+### Adaptive Desktop Grid & Multi-Line Storage Breadcrumbs
+![Desktop Search & Multi-Column Inventory Grid](docs/screenshots/desktop-search.png)
+
+### Split-Pane Location Tree, Custom Icons & Desktop Drag-and-Drop Organizer
+![Desktop Split-Pane Locations & Drag-and-Drop Organizer](docs/screenshots/desktop-places.png)
+
+### Mobile PWA & Natural-Language `✨ Ask AI` (Local/Tailscale Gemma 4 on `oMLX`)
+<p align="center">
+  <img src="docs/screenshots/mobile-ask-ai.png" alt="Mobile PWA with Gemma 4 Natural-Language Ask AI" width="340" />
+</p>
+
+---
+
 ## Highlights
 
 - **Portable Obsidian / Zen Notes Vault (`./vault/`):** Every Location and Item is a clean `.md` file with YAML frontmatter and relative Markdown links (`../Locations/...`, `../attachments/...`). Edit notes in Obsidian or Zen Notes and changes sync live into My Stuff via `chokidar`; move `./vault/` anywhere later without breaking a single link.
