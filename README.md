@@ -51,6 +51,18 @@ For production without file watching:
 npm start
 ```
 
+### Run Always-On in the Background (macOS `launchd` LaunchAgent)
+
+To keep **My Stuff** running automatically on login/reboot and self-restarting in the background (with logs written outside cloud-synced folders to `~/.mystuff/mystuff.{out,err}.log`):
+
+```bash
+npm run service:install     # installs & starts ~/Library/LaunchAgents/com.mystuff.server.plist
+npm run service:status      # checks launchd state & PID
+npm run service:logs        # tails recent stdout/stderr logs
+npm run service:restart     # restarts after pulling/building updates
+npm run service:uninstall   # stops & removes the LaunchAgent
+```
+
 Run the full automated 10-suite end-to-end test harness (uses an isolated temporary directory; never touches `./vault/`):
 
 ```bash

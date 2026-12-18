@@ -14,6 +14,11 @@
     "mcp": "tsx src/mcp/stdio.ts",
     "tailscale": "node scripts/tailscale-serve.mjs on",
     "tailscale:off": "node scripts/tailscale-serve.mjs off",
+    "service:install": "node scripts/macos-service.mjs install",
+    "service:status": "node scripts/macos-service.mjs status",
+    "service:restart": "node scripts/macos-service.mjs restart",
+    "service:logs": "node scripts/macos-service.mjs logs",
+    "service:uninstall": "node scripts/macos-service.mjs uninstall",
     "typecheck": "tsc --noEmit",
     "test": "tsx tests/verify.ts"
   },
