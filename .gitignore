@@ -1,0 +1,40 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment & local secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS, CLI & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.obsidian/
+.trash/
+agy
+
+# Personal inventory vault data — ignore EVERYTHING inside ./vault/
+# except the empty directory skeleton (.gitkeep files)
+vault/*
+!vault/Locations/
+vault/Locations/*
+!vault/Locations/.gitkeep
+!vault/Items/
+vault/Items/*
+!vault/Items/.gitkeep
+!vault/attachments/
+vault/attachments/*
+!vault/attachments/.gitkeep
+
+# Local SQLite caches (production cache lives outside the repo in ~/.mystuff/)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+.test-tmp/

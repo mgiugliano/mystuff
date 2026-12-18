@@ -1,0 +1,52 @@
+{
+  "name": "my-stuff",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal local-first inventory PWA backed by an Obsidian/Zen Notes Markdown vault and Tailscale HTTPS",
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"tsx watch src/server/index.ts\" \"vite\"",
+    "dev:api": "tsx watch src/server/index.ts",
+    "dev:web": "vite",
+    "build": "vite build",
+    "start": "NODE_ENV=production tsx src/server/index.ts",
+    "live": "NODE_ENV=production tsx watch src/server/index.ts",
+    "mcp": "tsx src/mcp/stdio.ts",
+    "tailscale": "node scripts/tailscale-serve.mjs on",
+    "tailscale:off": "node scripts/tailscale-serve.mjs off",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/verify.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@zxing/browser": "^0.1.5",
+    "@zxing/library": "^0.21.3",
+    "chokidar": "^4.0.3",
+    "dexie": "^4.0.11",
+    "hono": "^4.7.4",
+    "lucide-react": "^0.479.0",
+    "minisearch": "^7.1.2",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.3.0",
+    "sharp": "^0.33.5",
+    "yaml": "^2.7.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.14",
+    "@types/node": "^22.13.10",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.0.14",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.1",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}
